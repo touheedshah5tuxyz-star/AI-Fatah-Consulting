@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Al Fatah Logo Generator</title>
+    <style>
+        body { margin: 0; padding: 20px; background: white; }
+        .logo-container { display: flex; align-items: center; gap: 15px; font-family: Arial, sans-serif; }
+        .logo-circle { width: 60px; height: 60px; background: #1a365d; border: 3px solid #fbbf24; border-radius: 50%; display: flex; align-items: center; justify-content: center; }
+        .briefcase { width: 30px; height: 25px; background: #fbbf24; border-radius: 3px; position: relative; }
+        .briefcase::before { content: ''; position: absolute; top: -5px; left: 5px; width: 20px; height: 4px; background: #1a365d; border-radius: 2px; }
+        .briefcase::after { content: ''; position: absolute; top: 8px; left: 11px; width: 8px; height: 4px; background: #1a365d; border-radius: 1px; }
+        .text h1 { margin: 0; font-size: 24px; font-weight: bold; color: #1a365d; }
+        .text p { margin: 0; font-size: 12px; color: #666; line-height: 1.2; }
+    </style>
+</head>
+<body>
+    <div class="logo-container">
+        <div class="logo-circle">
+            <div class="briefcase"></div>
+        </div>
+        <div class="text">
+            <h1>AL FATAH</h1>
+            <p>BUSINESS & TAX</p>
+            <p>CONSULTANT</p>
+        </div>
+    </div>
+</body>
+</html>
